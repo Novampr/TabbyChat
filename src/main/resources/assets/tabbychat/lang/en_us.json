@@ -1,0 +1,12 @@
+{
+    "text.autoconfig.tabbychat.title": "TabbyChat Config",
+    "text.autoconfig.tabbychat.option.discordModule": "Discord Module Settings",
+    "text.autoconfig.tabbychat.option.discordModule.enabled": "Enabled",
+    "text.autoconfig.tabbychat.option.discordModule.token": "Discord Bot Token",
+    "text.autoconfig.tabbychat.option.discordModule.guildId": "Guild ID",
+    "text.autoconfig.tabbychat.option.discordModule.channelId": "Channel ID",
+    "text.autoconfig.tabbychat.option.staffModule": "Staff Chat Module Settings",
+    "text.autoconfig.tabbychat.option.staffModule.enabled": "Enabled",
+    "text.autoconfig.tabbychat.option.staffModule.staffChatPrefix": "Staff Chat Prefix",
+    "text.autoconfig.tabbychat.option.staffModule.staffChatFormat": "Staff Chat Format"
+}
